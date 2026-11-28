@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 880 400" role="img" aria-labelledby="hro-t hro-d">
+<title id="hro-t">Aniket Agicha — AI Engineer · Full-Stack Developer</title>
+<desc id="hro-d">Terminal-style hero: whoami Aniket Agicha, AI Engineer and Full-Stack Developer; B.S. Computer Science at SFSU, May 2027; experience at Techmed.AI and Impetus Technologies; shipped incidentlens, healthsync, prepai and crowdsim; principle: ship AI that&#x27;s measured, not just demoed. Focus cards: Python, Go and distributed systems, AI agents and LLMs.</desc>
+<style>
+.hro-s{font-family:Georgia, 'Times New Roman', Times, serif;}
+.hro-m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;}
+.hro-n{font-family:'Times New Roman', Times, 'Liberation Serif', serif;}
+.hro-sweep{animation:hro-sw 9s ease-in-out 1.2s infinite;}
+@keyframes hro-sw{0%{transform:translateX(0)}45%,100%{transform:translateX(1580px)}}
+@keyframes hro-fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes hro-draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.hro-l0{animation:hro-type 0.48s steps(8, jump-start) 0.35s both;}
+.hro-l1{animation:hro-type .45s steps(14, jump-start) 0.96s both;}
+.hro-l2{animation:hro-type 1.14s steps(19, jump-start) 1.51s both;}
+.hro-l3{animation:hro-type .45s steps(14, jump-start) 2.62s both;}
+.hro-l4{animation:hro-type 1.20s steps(20, jump-start) 3.17s both;}
+.hro-l5{animation:hro-type .45s steps(14, jump-start) 4.31s both;}
+.hro-l6{animation:hro-type 0.84s steps(14, jump-start) 4.86s both;}
+.hro-l7{animation:hro-type .45s steps(14, jump-start) 5.74s both;}
+.hro-l8{animation:hro-type 1.02s steps(17, jump-start) 6.29s both;}
+.hro-l9{animation:hro-type .45s steps(14, jump-start) 7.31s both;}
+.hro-pr{animation:hro-in .3s ease-out 7.86s both;}
+.hro-cur{animation:hro-blink 1.05s steps(1) infinite;}
+@keyframes hro-type{0%{clip-path:inset(-6px 100% -6px 0)}75%,100%{clip-path:inset(-6px 0 -6px 0)}}
+@keyframes hro-in{from{opacity:0}to{opacity:1}}
+@keyframes hro-blink{0%{opacity:1}50%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;}}
+</style>
+<defs><linearGradient id="hro-bg" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#0A1220"/><stop offset="1" stop-color="#04060B"/></linearGradient>
+<linearGradient id="hro-card" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#0E1A2E"/><stop offset="0.55" stop-color="#0A1220"/><stop offset="1" stop-color="#070C16"/></linearGradient>
+<linearGradient id="hro-edge" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#3FA9FF" stop-opacity="0.85"/><stop offset="0.35" stop-color="#1B2B45"/>
+  <stop offset="0.7" stop-color="#1B2B45"/><stop offset="1" stop-color="#1E6BFF" stop-opacity="0.7"/></linearGradient>
+<linearGradient id="hro-top" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#3FA9FF" stop-opacity="0"/><stop offset="0.3" stop-color="#9AD8FF" stop-opacity="0.9"/>
+  <stop offset="0.7" stop-color="#3FA9FF" stop-opacity="0.5"/><stop offset="1" stop-color="#3FA9FF" stop-opacity="0"/></linearGradient>
+<linearGradient id="hro-num" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#9AD8FF"/><stop offset="1" stop-color="#3FA9FF"/></linearGradient>
+<linearGradient id="hro-line" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#1E6BFF"/><stop offset="0.6" stop-color="#3FA9FF"/><stop offset="1" stop-color="#3FA9FF" stop-opacity="0"/></linearGradient>
+<linearGradient id="hro-shine" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#9AD8FF" stop-opacity="0"/><stop offset="0.5" stop-color="#9AD8FF" stop-opacity="0.13"/>
+  <stop offset="1" stop-color="#9AD8FF" stop-opacity="0"/></linearGradient>
+<radialGradient id="hro-halo" cx="0.85" cy="0" r="0.9">
+  <stop offset="0" stop-color="#1E6BFF" stop-opacity="0.30"/><stop offset="0.5" stop-color="#1E6BFF" stop-opacity="0.06"/>
+  <stop offset="1" stop-color="#1E6BFF" stop-opacity="0"/></radialGradient>
+<pattern id="hro-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+  <path d="M24 0H0V24" fill="none" stroke="#1B2B45" stroke-width="0.6" opacity="0.55"/></pattern>
+<pattern id="hro-scan" width="4" height="4" patternUnits="userSpaceOnUse">
+  <rect width="4" height="1" fill="#FFFFFF" opacity="0.025"/></pattern>
+<radialGradient id="hro-fadeg" cx="0.5" cy="0.35" r="0.75">
+  <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+<mask id="hro-fade" maskUnits="userSpaceOnUse" x="0" y="0" width="880" height="400">
+  <rect width="880" height="400" fill="url(#hro-fadeg)"/></mask>
+<filter id="hro-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="hro-soft" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="2.5"/></filter>
+<clipPath id="hro-clip"><rect x="0.5" y="0.5" width="879" height="399" rx="20"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="879" height="399" rx="20" fill="#04060B"/>
+<rect x="0.5" y="0.5" width="879" height="399" rx="20" fill="url(#hro-halo)"/>
+<rect width="880" height="400" fill="url(#hro-grid)" mask="url(#hro-fade)"/>
+<g opacity="0.9"><ellipse cx="735" cy="200" rx="330" ry="120" transform="rotate(-12 735 200)" fill="none" stroke="#3FA9FF" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="2 7"/><ellipse cx="735" cy="200" rx="250" ry="168" transform="rotate(18 735 200)" fill="none" stroke="#1E6BFF" stroke-opacity="0.12" stroke-width="1"/><circle r="3" fill="#9AD8FF"><animateMotion dur="26s" repeatCount="indefinite" rotate="auto" path="M405 200a330 120 0 1 0 660 0a330 120 0 1 0 -660 0" /></circle></g>
+<rect x="24" y="24" width="572" height="352" rx="14" fill="url(#hro-card)"/>
+<rect x="24" y="24" width="572" height="352" rx="14" fill="none" stroke="url(#hro-edge)" stroke-width="1"/>
+<rect x="48" y="24" width="524" height="1" fill="url(#hro-top)" opacity="0.8"/>
+<rect x="24.5" y="24.5" width="571" height="34" rx="14" fill="#0E1A2E" opacity="0.6"/>
+<rect x="24" y="58" width="572" height="1" fill="#1B2B45"/>
+<circle cx="46" cy="41.5" r="5" fill="#1E6BFF"/><circle cx="63" cy="41.5" r="5" fill="#3FA9FF" opacity="0.8"/><circle cx="80" cy="41.5" r="5" fill="#9AD8FF" opacity="0.55"/>
+<text x="310" y="45.5" class="hro-m" font-size="11.5" fill="#7E8FAD" text-anchor="middle">aniket@sf: ~/aniketagicha21-code — zsh</text>
+<text x="578" y="45.5" class="hro-m" font-size="10.5" fill="#7E8FAD" text-anchor="end" opacity="0.8">● live</text>
+<text x="50" y="92" class="hro-m hro-l0" font-size="15" xml:space="preserve"><tspan fill="#3FA9FF">$ </tspan><tspan fill="#9AD8FF">whoami</tspan></text>
+<text x="50" y="118" class="hro-m hro-l1" font-size="15" xml:space="preserve"><tspan fill="#FFFFFF" font-weight="700">Aniket Agicha</tspan><tspan fill="#7E8FAD"> : </tspan><tspan fill="#EAF2FF">AI Engineer · Full-Stack Developer</tspan></text>
+<rect x="50" y="124" width="117.4" height="3" rx="1.5" fill="#3FA9FF" filter="url(#hro-soft)" style="transform-origin:50px 0;animation:hro-draw .6s ease-out 1.26s both"/>
+<rect x="50" y="125" width="117.4" height="1.2" fill="#9AD8FF" style="transform-origin:50px 0;animation:hro-draw .6s ease-out 1.26s both"/>
+<text x="50" y="144" class="hro-m hro-l2" font-size="15" xml:space="preserve"><tspan fill="#3FA9FF">$ </tspan><tspan fill="#9AD8FF">cat education.txt</tspan></text>
+<text x="50" y="170" class="hro-m hro-l3" font-size="15" fill="#EAF2FF">B.S. Computer Science · SFSU · May 2027</text>
+<text x="50" y="196" class="hro-m hro-l4" font-size="15" xml:space="preserve"><tspan fill="#3FA9FF">$ </tspan><tspan fill="#9AD8FF">cat experience.txt</tspan></text>
+<text x="50" y="222" class="hro-m hro-l5" font-size="15" fill="#EAF2FF">Techmed.AI · Impetus Technologies</text>
+<text x="50" y="248" class="hro-m hro-l6" font-size="15" xml:space="preserve"><tspan fill="#3FA9FF">$ </tspan><tspan fill="#9AD8FF">ls ./shipped</tspan></text>
+<text x="50" y="274" class="hro-m hro-l7" font-size="15" xml:space="preserve"><tspan fill="#3FA9FF" font-weight="700">incidentlens</tspan><tspan>   </tspan><tspan fill="#3FA9FF" font-weight="700">healthsync</tspan><tspan>   </tspan><tspan fill="#3FA9FF" font-weight="700">prepai</tspan><tspan>   </tspan><tspan fill="#3FA9FF" font-weight="700">crowdsim</tspan><tspan>   </tspan></text>
+<text x="50" y="300" class="hro-m hro-l8" font-size="15" xml:space="preserve"><tspan fill="#3FA9FF">$ </tspan><tspan fill="#9AD8FF">echo $PRINCIPLE</tspan></text>
+<text x="50" y="326" class="hro-m hro-l9" font-size="15" fill="#9AD8FF" font-style="italic"><tspan fill="#7E8FAD">“</tspan>Ship AI that&#x27;s measured, not just demoed.<tspan fill="#7E8FAD">”</tspan></text>
+<g class="hro-pr"><text x="50" y="352" class="hro-m" font-size="15" fill="#3FA9FF" xml:space="preserve">$ </text><rect class="hro-cur" x="68.1" y="339" width="9.0" height="17" fill="#3FA9FF"/><rect class="hro-cur" x="66.1" y="337" width="13.0" height="21" fill="#3FA9FF" opacity="0.35" filter="url(#hro-soft)"/></g>
+<g class="hro-c0">
+<rect x="614" y="24" width="242" height="108" rx="12" fill="url(#hro-card)"/>
+<rect x="614" y="24" width="242" height="108" rx="12" fill="none" stroke="url(#hro-edge)" stroke-width="1"/>
+<rect x="638" y="24" width="194" height="1" fill="url(#hro-top)" opacity="0.8"/>
+<text x="634" y="52" class="hro-m" font-size="10.5" fill="#3FA9FF" letter-spacing="2.2" text-anchor="start">PRIMARY</text>
+<text x="838" y="52" class="hro-m" font-size="10.5" fill="#7E8FAD" text-anchor="end">01</text>
+<text x="634" y="90" class="hro-s" font-size="26" fill="url(#hro-num)">Python</text>
+<rect x="634" y="100" width="28" height="2" rx="1" fill="#3FA9FF"/>
+<text x="634" y="119" class="hro-m" font-size="10.5" fill="#7E8FAD">pytorch · fastapi · ml</text>
+</g>
+<g class="hro-c1">
+<rect x="614" y="146" width="242" height="108" rx="12" fill="url(#hro-card)"/>
+<rect x="614" y="146" width="242" height="108" rx="12" fill="none" stroke="url(#hro-edge)" stroke-width="1"/>
+<rect x="638" y="146" width="194" height="1" fill="url(#hro-top)" opacity="0.8"/>
+<text x="634" y="174" class="hro-m" font-size="10.5" fill="#3FA9FF" letter-spacing="2.2" text-anchor="start">SYSTEMS</text>
+<text x="838" y="174" class="hro-m" font-size="10.5" fill="#7E8FAD" text-anchor="end">02</text>
+<text x="634" y="212" class="hro-s" font-size="26" fill="url(#hro-num)">Go / Distributed</text>
+<rect x="634" y="222" width="28" height="2" rx="1" fill="#3FA9FF"/>
+<text x="634" y="241" class="hro-m" font-size="10.5" fill="#7E8FAD">go · kubernetes · docker</text>
+</g>
+<g class="hro-c2">
+<rect x="614" y="268" width="242" height="108" rx="12" fill="url(#hro-card)"/>
+<rect x="614" y="268" width="242" height="108" rx="12" fill="none" stroke="url(#hro-edge)" stroke-width="1"/>
+<rect x="638" y="268" width="194" height="1" fill="url(#hro-top)" opacity="0.8"/>
+<text x="634" y="296" class="hro-m" font-size="10.5" fill="#3FA9FF" letter-spacing="2.2" text-anchor="start">FOCUS</text>
+<text x="838" y="296" class="hro-m" font-size="10.5" fill="#7E8FAD" text-anchor="end">03</text>
+<text x="634" y="334" class="hro-s" font-size="24" fill="url(#hro-num)">AI Agents &amp; LLMs</text>
+<rect x="634" y="344" width="28" height="2" rx="1" fill="#3FA9FF"/>
+<text x="634" y="363" class="hro-m" font-size="10.5" fill="#7E8FAD">agents · mcp · rag · evals</text>
+</g>
+<g clip-path="url(#hro-clip)">
+  <rect width="880" height="400" fill="url(#hro-scan)"/>
+  <g class="hro-sweep"><rect x="-520" y="-40" width="300" height="480" fill="url(#hro-shine)" transform="skewX(-18)"/></g>
+</g>
+<rect x="0.5" y="0.5" width="879" height="399" rx="20" fill="none" stroke="url(#hro-edge)" stroke-width="1"/>
+<rect x="60" y="0" width="760" height="1" fill="url(#hro-top)"/>
+</svg>

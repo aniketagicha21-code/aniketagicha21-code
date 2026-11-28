@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 880 96" role="img" aria-labelledby="ftr-t ftr-d">
+<title id="ftr-t">built by Aniket Agicha · San Francisco</title>
+<desc id="ftr-d">Animated footer line.</desc>
+<style>
+.ftr-s{font-family:Georgia, 'Times New Roman', Times, serif;}
+.ftr-m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;}
+.ftr-n{font-family:'Times New Roman', Times, 'Liberation Serif', serif;}
+.ftr-sweep{animation:ftr-sw 9s ease-in-out 1.2s infinite;}
+@keyframes ftr-sw{0%{transform:translateX(0)}45%,100%{transform:translateX(1580px)}}
+@keyframes ftr-fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes ftr-draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.ftr-run{animation:ftr-run 5.5s cubic-bezier(.45,0,.25,1) infinite;}@keyframes ftr-run{0%{transform:translateX(0)}100%{transform:translateX(840px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;}}
+</style>
+<defs><linearGradient id="ftr-bg" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#0A1220"/><stop offset="1" stop-color="#04060B"/></linearGradient>
+<linearGradient id="ftr-card" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#0E1A2E"/><stop offset="0.55" stop-color="#0A1220"/><stop offset="1" stop-color="#070C16"/></linearGradient>
+<linearGradient id="ftr-edge" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#3FA9FF" stop-opacity="0.85"/><stop offset="0.35" stop-color="#1B2B45"/>
+  <stop offset="0.7" stop-color="#1B2B45"/><stop offset="1" stop-color="#1E6BFF" stop-opacity="0.7"/></linearGradient>
+<linearGradient id="ftr-top" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#3FA9FF" stop-opacity="0"/><stop offset="0.3" stop-color="#9AD8FF" stop-opacity="0.9"/>
+  <stop offset="0.7" stop-color="#3FA9FF" stop-opacity="0.5"/><stop offset="1" stop-color="#3FA9FF" stop-opacity="0"/></linearGradient>
+<linearGradient id="ftr-num" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#9AD8FF"/><stop offset="1" stop-color="#3FA9FF"/></linearGradient>
+<linearGradient id="ftr-line" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#1E6BFF"/><stop offset="0.6" stop-color="#3FA9FF"/><stop offset="1" stop-color="#3FA9FF" stop-opacity="0"/></linearGradient>
+<linearGradient id="ftr-shine" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#9AD8FF" stop-opacity="0"/><stop offset="0.5" stop-color="#9AD8FF" stop-opacity="0.13"/>
+  <stop offset="1" stop-color="#9AD8FF" stop-opacity="0"/></linearGradient>
+<radialGradient id="ftr-halo" cx="0.85" cy="0" r="0.9">
+  <stop offset="0" stop-color="#1E6BFF" stop-opacity="0.30"/><stop offset="0.5" stop-color="#1E6BFF" stop-opacity="0.06"/>
+  <stop offset="1" stop-color="#1E6BFF" stop-opacity="0"/></radialGradient>
+<pattern id="ftr-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+  <path d="M24 0H0V24" fill="none" stroke="#1B2B45" stroke-width="0.6" opacity="0.55"/></pattern>
+<pattern id="ftr-scan" width="4" height="4" patternUnits="userSpaceOnUse">
+  <rect width="4" height="1" fill="#FFFFFF" opacity="0.025"/></pattern>
+<radialGradient id="ftr-fadeg" cx="0.5" cy="0.35" r="0.75">
+  <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+<mask id="ftr-fade" maskUnits="userSpaceOnUse" x="0" y="0" width="880" height="96">
+  <rect width="880" height="96" fill="url(#ftr-fadeg)"/></mask>
+<filter id="ftr-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="ftr-soft" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="2.5"/></filter>
+<clipPath id="ftr-clip"><rect x="0.5" y="0.5" width="879" height="95" rx="20"/></clipPath>
+<linearGradient id="ftr-beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3FA9FF" stop-opacity="0"/>
+<stop offset="0.7" stop-color="#9AD8FF"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>
+<clipPath id="ftr-lc"><rect x="40" y="30" width="800" height="12"/></clipPath></defs>
+<rect x="40" y="35.5" width="800" height="1" fill="#1B2B45"/>
+<rect x="40" y="35.5" width="800" height="1" fill="url(#ftr-line)" opacity="0.6"/>
+<g clip-path="url(#ftr-lc)"><g class="ftr-run">
+<rect x="-160" y="34" width="160" height="4" rx="2" fill="url(#ftr-beam)" filter="url(#ftr-soft)"/>
+<rect x="-160" y="35.5" width="160" height="1" fill="url(#ftr-beam)"/></g></g>
+<path d="M40 36l-5 0M840 36l5 0" stroke="#3FA9FF" stroke-width="1"/>
+<rect x="31" y="32" width="8" height="8" transform="rotate(45 35 36)" fill="#04060B" stroke="#3FA9FF"/>
+<rect x="841" y="32" width="8" height="8" transform="rotate(45 845 36)" fill="#04060B" stroke="#3FA9FF"/>
+<text x="440.0" y="70" class="ftr-m" font-size="12" fill="#7E8FAD" text-anchor="middle" letter-spacing="1.5">built by <tspan fill="#9AD8FF">Aniket Agicha</tspan> · San Francisco</text>
+</svg>

@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 880 384" role="img" aria-labelledby="pj1-t pj1-d">
+<title id="pj1-t">IncidentLens — AI Incident Root-Cause Investigator</title>
+<desc id="pj1-d">Traces production alerts across microservices, GPU nodes and switches to the component that failed first · 3-agent LLM workflow + evals. 99.9% root-cause accuracy 1,000 held-out incidents vs 64.6% first-alert; 7,400 req/s Go ingestion idempotency keys + WAL; 0 duplicates across 38,000 concurrent requests. Built with Python, Go, FastAPI, React, Kubernetes, MCP.</desc>
+<style>
+.pj1-s{font-family:Georgia, 'Times New Roman', Times, serif;}
+.pj1-m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;}
+.pj1-n{font-family:'Times New Roman', Times, 'Liberation Serif', serif;}
+.pj1-sweep{animation:pj1-sw 9s ease-in-out 1.2s infinite;}
+@keyframes pj1-sw{0%{transform:translateX(0)}45%,100%{transform:translateX(1580px)}}
+@keyframes pj1-fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pj1-draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes pj1-dash{to{stroke-dashoffset:-20}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;}}
+</style>
+<defs><linearGradient id="pj1-bg" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#0A1220"/><stop offset="1" stop-color="#04060B"/></linearGradient>
+<linearGradient id="pj1-card" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#0E1A2E"/><stop offset="0.55" stop-color="#0A1220"/><stop offset="1" stop-color="#070C16"/></linearGradient>
+<linearGradient id="pj1-edge" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#3FA9FF" stop-opacity="0.85"/><stop offset="0.35" stop-color="#1B2B45"/>
+  <stop offset="0.7" stop-color="#1B2B45"/><stop offset="1" stop-color="#1E6BFF" stop-opacity="0.7"/></linearGradient>
+<linearGradient id="pj1-top" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#3FA9FF" stop-opacity="0"/><stop offset="0.3" stop-color="#9AD8FF" stop-opacity="0.9"/>
+  <stop offset="0.7" stop-color="#3FA9FF" stop-opacity="0.5"/><stop offset="1" stop-color="#3FA9FF" stop-opacity="0"/></linearGradient>
+<linearGradient id="pj1-num" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#9AD8FF"/><stop offset="1" stop-color="#3FA9FF"/></linearGradient>
+<linearGradient id="pj1-line" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#1E6BFF"/><stop offset="0.6" stop-color="#3FA9FF"/><stop offset="1" stop-color="#3FA9FF" stop-opacity="0"/></linearGradient>
+<linearGradient id="pj1-shine" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#9AD8FF" stop-opacity="0"/><stop offset="0.5" stop-color="#9AD8FF" stop-opacity="0.13"/>
+  <stop offset="1" stop-color="#9AD8FF" stop-opacity="0"/></linearGradient>
+<radialGradient id="pj1-halo" cx="0.85" cy="0" r="0.9">
+  <stop offset="0" stop-color="#1E6BFF" stop-opacity="0.30"/><stop offset="0.5" stop-color="#1E6BFF" stop-opacity="0.06"/>
+  <stop offset="1" stop-color="#1E6BFF" stop-opacity="0"/></radialGradient>
+<pattern id="pj1-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+  <path d="M24 0H0V24" fill="none" stroke="#1B2B45" stroke-width="0.6" opacity="0.55"/></pattern>
+<pattern id="pj1-scan" width="4" height="4" patternUnits="userSpaceOnUse">
+  <rect width="4" height="1" fill="#FFFFFF" opacity="0.025"/></pattern>
+<radialGradient id="pj1-fadeg" cx="0.5" cy="0.35" r="0.75">
+  <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+<mask id="pj1-fade" maskUnits="userSpaceOnUse" x="0" y="0" width="880" height="384">
+  <rect width="880" height="384" fill="url(#pj1-fadeg)"/></mask>
+<filter id="pj1-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="pj1-soft" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="2.5"/></filter>
+<clipPath id="pj1-clip"><rect x="0.5" y="0.5" width="879" height="383" rx="20"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="879" height="383" rx="20" fill="#04060B"/>
+<rect x="0.5" y="0.5" width="879" height="383" rx="20" fill="url(#pj1-halo)"/>
+<rect width="880" height="384" fill="url(#pj1-grid)" mask="url(#pj1-fade)"/>
+<g class="pj1-in">
+<text x="40" y="50" class="pj1-m" font-size="11" fill="#3FA9FF" letter-spacing="2.2" text-anchor="start">01 · AI · INFRA · 2026</text>
+<text x="38" y="106" class="pj1-s" font-size="50" fill="url(#pj1-num)">IncidentLens</text>
+<text x="40" y="136" class="pj1-s" font-size="19" font-style="italic" fill="#9AD8FF">AI Incident Root-Cause Investigator</text>
+<text x="40" y="168" class="pj1-m" font-size="12" fill="#7E8FAD">Traces production alerts across microservices, GPU nodes and switches</text>
+<text x="40" y="187" class="pj1-m" font-size="12" fill="#7E8FAD">to the component that failed first · 3-agent LLM workflow + evals</text>
+</g>
+<g class="pj1-st">
+<text x="39" y="252" class="pj1-n" font-size="48" fill="url(#pj1-num)">99.9%</text>
+<text x="40" y="274" class="pj1-m" font-size="10.5" fill="#EAF2FF">root-cause accuracy</text>
+<text x="40" y="288" class="pj1-m" font-size="10.5" fill="#7E8FAD">1,000 held-out incidents</text>
+<text x="40" y="302" class="pj1-m" font-size="10.5" fill="#7E8FAD">vs 64.6% first-alert</text>
+<text x="223" y="252" class="pj1-n" font-size="48" fill="url(#pj1-num)">7,400</text>
+<text x="224" y="274" class="pj1-m" font-size="10.5" fill="#EAF2FF">req/s Go ingestion</text>
+<text x="224" y="288" class="pj1-m" font-size="10.5" fill="#7E8FAD">idempotency keys + WAL</text>
+<rect x="210" y="214" width="1" height="86" fill="#1B2B45"/>
+<text x="407" y="252" class="pj1-n" font-size="48" fill="url(#pj1-num)">0</text>
+<text x="408" y="274" class="pj1-m" font-size="10.5" fill="#EAF2FF">duplicates across</text>
+<text x="408" y="288" class="pj1-m" font-size="10.5" fill="#7E8FAD">38,000 concurrent</text>
+<text x="408" y="302" class="pj1-m" font-size="10.5" fill="#7E8FAD">requests</text>
+<rect x="394" y="214" width="1" height="86" fill="#1B2B45"/>
+</g>
+<rect x="40.0" y="322" width="61.7" height="24" rx="12" fill="#0A1220" stroke="#1E6BFF" stroke-opacity="0.55"/><text x="70.9" y="338" class="pj1-m" font-size="11" fill="#9AD8FF" text-anchor="middle">Python</text>
+<rect x="109.7" y="322" width="35.2" height="24" rx="12" fill="#0A1220" stroke="#1E6BFF" stroke-opacity="0.55"/><text x="127.4" y="338" class="pj1-m" font-size="11" fill="#9AD8FF" text-anchor="middle">Go</text>
+<rect x="153.0" y="322" width="68.4" height="24" rx="12" fill="#0A1220" stroke="#1E6BFF" stroke-opacity="0.55"/><text x="187.2" y="338" class="pj1-m" font-size="11" fill="#9AD8FF" text-anchor="middle">FastAPI</text>
+<rect x="229.3" y="322" width="55.1" height="24" rx="12" fill="#0A1220" stroke="#1E6BFF" stroke-opacity="0.55"/><text x="256.9" y="338" class="pj1-m" font-size="11" fill="#9AD8FF" text-anchor="middle">React</text>
+<rect x="292.4" y="322" width="88.2" height="24" rx="12" fill="#0A1220" stroke="#1E6BFF" stroke-opacity="0.55"/><text x="336.6" y="338" class="pj1-m" font-size="11" fill="#9AD8FF" text-anchor="middle">Kubernetes</text>
+<rect x="388.7" y="322" width="41.9" height="24" rx="12" fill="#0A1220" stroke="#1E6BFF" stroke-opacity="0.55"/><text x="409.6" y="338" class="pj1-m" font-size="11" fill="#9AD8FF" text-anchor="middle">MCP</text>
+<rect x="608" y="32" width="240" height="320" rx="14" fill="#04060B" opacity="0.55"/><rect x="608" y="32" width="240" height="320" rx="14" fill="url(#pj1-grid)" opacity="0.8"/><rect x="608" y="32" width="240" height="320" rx="14" fill="none" stroke="#1B2B45"/><rect x="628" y="32" width="200" height="1" fill="url(#pj1-top)" opacity="0.7"/><text x="624" y="338" class="pj1-m" font-size="9.5" fill="#7E8FAD">fig. 01 — alert → root cause trace</text>
+<line x1="648" y1="88" x2="660" y2="162" stroke="#1B2B45" stroke-width="1.2"/>
+<line x1="728.0" y1="80" x2="734.0" y2="168" stroke="#1B2B45" stroke-width="1.2"/>
+<line x1="808" y1="88" x2="802" y2="158" stroke="#1B2B45" stroke-width="1.2"/>
+<line x1="660" y1="162" x2="678" y2="238" stroke="#1B2B45" stroke-width="1.2"/>
+<line x1="734.0" y1="168" x2="678" y2="238" stroke="#1B2B45" stroke-width="1.2"/>
+<line x1="734.0" y1="168" x2="778" y2="236" stroke="#1B2B45" stroke-width="1.2"/>
+<line x1="802" y1="158" x2="778" y2="236" stroke="#1B2B45" stroke-width="1.2"/>
+<line x1="678" y1="238" x2="728.0" y2="298" stroke="#1B2B45" stroke-width="1.2"/>
+<line x1="778" y1="236" x2="728.0" y2="298" stroke="#1B2B45" stroke-width="1.2"/>
+<line x1="660" y1="162" x2="734.0" y2="168" stroke="#1B2B45" stroke-width="1.2"/>
+<path d="M728.0 80 L734.0 168 L778 236 L728.0 298" fill="none" stroke="#3FA9FF" stroke-width="5" opacity="0.35" filter="url(#pj1-soft)"/>
+<path d="M728.0 80 L734.0 168 L778 236 L728.0 298" fill="none" stroke="#3FA9FF" stroke-width="1.6" stroke-dasharray="5 5" style="animation:pj1-dash 1.4s linear infinite"/>
+<circle cx="648" cy="88" r="6" fill="#0E1A2E" stroke="#7E8FAD" stroke-width="1.3"/>
+<path d="M648 85v3.2M648 90.6v.1" stroke="#9AD8FF" stroke-width="1.6" stroke-linecap="round"/>
+<text x="648" y="74" class="pj1-m" font-size="9.5" fill="#7E8FAD" text-anchor="middle">alert</text>
+<circle cx="728.0" cy="80" r="6" fill="#0E1A2E" stroke="#9AD8FF" stroke-width="1.3"/>
+<path d="M728.0 77v3.2M728.0 82.6v.1" stroke="#9AD8FF" stroke-width="1.6" stroke-linecap="round"/>
+<text x="728.0" y="66" class="pj1-m" font-size="9.5" fill="#7E8FAD" text-anchor="middle">alert</text>
+<circle cx="808" cy="88" r="6" fill="#0E1A2E" stroke="#7E8FAD" stroke-width="1.3"/>
+<path d="M808 85v3.2M808 90.6v.1" stroke="#9AD8FF" stroke-width="1.6" stroke-linecap="round"/>
+<text x="808" y="74" class="pj1-m" font-size="9.5" fill="#7E8FAD" text-anchor="middle">alert</text>
+<circle cx="660" cy="162" r="7" fill="#0E1A2E" stroke="#7E8FAD" stroke-width="1.3"/>
+<text x="660" y="184" class="pj1-m" font-size="9.5" fill="#7E8FAD" text-anchor="middle">svc-api</text>
+<circle cx="734.0" cy="168" r="7" fill="#0E1A2E" stroke="#9AD8FF" stroke-width="1.3"/>
+<text x="744.0" y="159" class="pj1-m" font-size="9.5" fill="#7E8FAD">svc-pay</text>
+<circle cx="802" cy="158" r="7" fill="#0E1A2E" stroke="#7E8FAD" stroke-width="1.3"/>
+<text x="802" y="180" class="pj1-m" font-size="9.5" fill="#7E8FAD" text-anchor="middle">svc-feed</text>
+<circle cx="678" cy="238" r="7" fill="#0E1A2E" stroke="#7E8FAD" stroke-width="1.3"/>
+<text x="665" y="242" class="pj1-m" font-size="9.5" fill="#7E8FAD" text-anchor="end">gpu-node</text>
+<circle cx="778" cy="236" r="7" fill="#0E1A2E" stroke="#9AD8FF" stroke-width="1.3"/>
+<text x="791" y="240" class="pj1-m" font-size="9.5" fill="#7E8FAD">gpu-node</text>
+<circle cx="728.0" cy="298" r="9" fill="none" stroke="#3FA9FF" stroke-width="1.2"><animate attributeName="r" values="9;22;9" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0.9" dur="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="728.0" cy="298" r="12" fill="#3FA9FF" opacity="0.4" filter="url(#pj1-soft)"/>
+<circle cx="728.0" cy="298" r="8" fill="#3FA9FF"/>
+<text x="745.0" y="302" class="pj1-m" font-size="10" fill="#9AD8FF">failed first</text>
+<text x="713.0" y="302" class="pj1-m" font-size="9.5" fill="#7E8FAD" text-anchor="end">switch</text>
+<g clip-path="url(#pj1-clip)">
+  <rect width="880" height="384" fill="url(#pj1-scan)"/>
+  <g class="pj1-sweep"><rect x="-520" y="-40" width="300" height="464" fill="url(#pj1-shine)" transform="skewX(-18)"/></g>
+</g>
+<rect x="0.5" y="0.5" width="879" height="383" rx="20" fill="none" stroke="url(#pj1-edge)" stroke-width="1"/>
+<rect x="60" y="0" width="760" height="1" fill="url(#pj1-top)"/>
+</svg>

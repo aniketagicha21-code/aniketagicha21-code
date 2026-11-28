@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Local render / preview output used only for checking
+renders/
+preview/
+render/
+*.render.png
+*-preview.png
+
+# Never commit environment files
+.env
+.env.*
