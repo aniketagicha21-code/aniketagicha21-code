@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/aniket-hero.svg" width="100%" alt="Terminal: whoami — Aniket Agicha, AI Engineer · Full-Stack Developer. B.S. Computer Science, SFSU, May 2027. Experience: Techmed.AI, Impetus Technologies. Shipped: incidentlens, healthsync, prepai, crowdsim. Principle: ship AI that's measured, not just demoed.">
+  <img src="assets/aniket-hero.svg" width="100%" alt="Hi, I’m Aniket Agicha — AI Engineer · Full-Stack Developer · San Francisco. Terminal: whoami — Aniket Agicha, AI Engineer · Full-Stack Developer. B.S. Computer Science, SFSU, May 2027. Experience: Techmed.AI, Impetus Technologies. Shipped: incidentlens, healthsync, prepai, crowdsim. Principle: ship AI that's measured, not just demoed.">
 </p>
 
 <img src="assets/aniket-portrait.png" width="132" align="left" alt="Portrait of Aniket Agicha">
@@ -15,7 +15,7 @@ Finishing my B.S. in Computer Science at San Francisco State (May 2027), with ex
 <br>
 
 <p align="center">
-  <img src="assets/recognition.svg" width="100%" alt="01 · Recognition — Proof, on the record. SF Hacks 2025: Top 10 out of 80+ teams, led a 4-person team. ACM at SFSU: Project Lead, AI/ML Special Interest Group — 8 students, workshop attendance 12 → 40+. Experience: Techmed.AI, AI/ML Engineer, Delhi, India (Jun 2024–Aug 2025); Impetus Technologies, Software Engineer Intern (Jun–Aug 2026).">
+  <img src="assets/recognition.svg" width="100%" alt="01 · Recognition — Proof, on the record. SF Hacks 2025: Top 10 of 80+ teams, led a 4-person team, AI-powered job matching app. ACM at SFSU: Project Lead, AI/ML Special Interest Group — 8 students, workshop attendance 12 → 40+. Experience: Techmed.AI, AI/ML Engineer, Delhi, India (Jun 2024–Aug 2025); Impetus Technologies, Software Engineer Intern (Jun–Aug 2026).">
 </p>
 
 <br>

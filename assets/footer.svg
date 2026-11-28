@@ -17,8 +17,8 @@
 <linearGradient id="ftr-card" x1="0" y1="0" x2="1" y2="1">
   <stop offset="0" stop-color="#0E1A2E"/><stop offset="0.55" stop-color="#0A1220"/><stop offset="1" stop-color="#070C16"/></linearGradient>
 <linearGradient id="ftr-edge" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0" stop-color="#3FA9FF" stop-opacity="0.85"/><stop offset="0.35" stop-color="#1B2B45"/>
-  <stop offset="0.7" stop-color="#1B2B45"/><stop offset="1" stop-color="#1E6BFF" stop-opacity="0.7"/></linearGradient>
+  <stop offset="0" stop-color="#3FA9FF" stop-opacity="0.95"/><stop offset="0.35" stop-color="#3FA9FF" stop-opacity="0.4"/>
+  <stop offset="0.7" stop-color="#3FA9FF" stop-opacity="0.4"/><stop offset="1" stop-color="#1E6BFF" stop-opacity="0.9"/></linearGradient>
 <linearGradient id="ftr-top" x1="0" y1="0" x2="1" y2="0">
   <stop offset="0" stop-color="#3FA9FF" stop-opacity="0"/><stop offset="0.3" stop-color="#9AD8FF" stop-opacity="0.9"/>
   <stop offset="0.7" stop-color="#3FA9FF" stop-opacity="0.5"/><stop offset="1" stop-color="#3FA9FF" stop-opacity="0"/></linearGradient>
@@ -30,7 +30,7 @@
   <stop offset="0" stop-color="#9AD8FF" stop-opacity="0"/><stop offset="0.5" stop-color="#9AD8FF" stop-opacity="0.13"/>
   <stop offset="1" stop-color="#9AD8FF" stop-opacity="0"/></linearGradient>
 <radialGradient id="ftr-halo" cx="0.85" cy="0" r="0.9">
-  <stop offset="0" stop-color="#1E6BFF" stop-opacity="0.30"/><stop offset="0.5" stop-color="#1E6BFF" stop-opacity="0.06"/>
+  <stop offset="0" stop-color="#1E6BFF" stop-opacity="0.42"/><stop offset="0.5" stop-color="#1E6BFF" stop-opacity="0.10"/>
   <stop offset="1" stop-color="#1E6BFF" stop-opacity="0"/></radialGradient>
 <pattern id="ftr-grid" width="24" height="24" patternUnits="userSpaceOnUse">
   <path d="M24 0H0V24" fill="none" stroke="#1B2B45" stroke-width="0.6" opacity="0.55"/></pattern>
@@ -42,10 +42,19 @@
   <rect width="880" height="96" fill="url(#ftr-fadeg)"/></mask>
 <filter id="ftr-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
 <filter id="ftr-soft" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="2.5"/></filter>
+<radialGradient id="ftr-cglow" cx="0" cy="0" r="1">
+  <stop offset="0" stop-color="#1E6BFF" stop-opacity="0.42"/><stop offset="0.45" stop-color="#1E6BFF" stop-opacity="0.12"/>
+  <stop offset="1" stop-color="#1E6BFF" stop-opacity="0"/></radialGradient>
+<filter id="ftr-neon" x="-20%" y="-45%" width="140%" height="190%" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/><feFlood flood-color="#3FA9FF" flood-opacity="0.9"/>
+  <feComposite in2="b" operator="in" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="ftr-bloom" x="-20%" y="-35%" width="140%" height="170%"><feGaussianBlur stdDeviation="5"/></filter>
 <clipPath id="ftr-clip"><rect x="0.5" y="0.5" width="879" height="95" rx="20"/></clipPath>
 <linearGradient id="ftr-beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3FA9FF" stop-opacity="0"/>
 <stop offset="0.7" stop-color="#9AD8FF"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>
 <clipPath id="ftr-lc"><rect x="40" y="30" width="800" height="12"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="879" height="95" rx="20" fill="#04060B"/>
+<rect x="0.5" y="0.5" width="879" height="95" rx="20" fill="url(#ftr-halo)"/>
 <rect x="40" y="35.5" width="800" height="1" fill="#1B2B45"/>
 <rect x="40" y="35.5" width="800" height="1" fill="url(#ftr-line)" opacity="0.6"/>
 <g clip-path="url(#ftr-lc)"><g class="ftr-run">
@@ -55,4 +64,11 @@
 <rect x="31" y="32" width="8" height="8" transform="rotate(45 35 36)" fill="#04060B" stroke="#3FA9FF"/>
 <rect x="841" y="32" width="8" height="8" transform="rotate(45 845 36)" fill="#04060B" stroke="#3FA9FF"/>
 <text x="440.0" y="70" class="ftr-m" font-size="12" fill="#7E8FAD" text-anchor="middle" letter-spacing="1.5">built by <tspan fill="#9AD8FF">Aniket Agicha</tspan> · San Francisco</text>
+<g clip-path="url(#ftr-clip)">
+  <rect width="880" height="96" fill="url(#ftr-scan)"/>
+  <g class="ftr-sweep"><rect x="-520" y="-40" width="300" height="176" fill="url(#ftr-shine)" transform="skewX(-18)"/></g>
+</g>
+<g clip-path="url(#ftr-clip)"><rect x="0.75" y="0.75" width="878.5" height="94.5" rx="20" fill="none" stroke="#1E6BFF" stroke-width="6" opacity="0.55" filter="url(#ftr-blur)"/></g>
+<rect x="0.75" y="0.75" width="878.5" height="94.5" rx="20" fill="none" stroke="url(#ftr-edge)" stroke-width="1.5"/>
+<rect x="60" y="0" width="760" height="1.5" fill="url(#ftr-top)"/>
 </svg>

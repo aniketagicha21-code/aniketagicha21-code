@@ -18,8 +18,8 @@
 <linearGradient id="log-card" x1="0" y1="0" x2="1" y2="1">
   <stop offset="0" stop-color="#0E1A2E"/><stop offset="0.55" stop-color="#0A1220"/><stop offset="1" stop-color="#070C16"/></linearGradient>
 <linearGradient id="log-edge" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0" stop-color="#3FA9FF" stop-opacity="0.85"/><stop offset="0.35" stop-color="#1B2B45"/>
-  <stop offset="0.7" stop-color="#1B2B45"/><stop offset="1" stop-color="#1E6BFF" stop-opacity="0.7"/></linearGradient>
+  <stop offset="0" stop-color="#3FA9FF" stop-opacity="0.95"/><stop offset="0.35" stop-color="#3FA9FF" stop-opacity="0.4"/>
+  <stop offset="0.7" stop-color="#3FA9FF" stop-opacity="0.4"/><stop offset="1" stop-color="#1E6BFF" stop-opacity="0.9"/></linearGradient>
 <linearGradient id="log-top" x1="0" y1="0" x2="1" y2="0">
   <stop offset="0" stop-color="#3FA9FF" stop-opacity="0"/><stop offset="0.3" stop-color="#9AD8FF" stop-opacity="0.9"/>
   <stop offset="0.7" stop-color="#3FA9FF" stop-opacity="0.5"/><stop offset="1" stop-color="#3FA9FF" stop-opacity="0"/></linearGradient>
@@ -31,7 +31,7 @@
   <stop offset="0" stop-color="#9AD8FF" stop-opacity="0"/><stop offset="0.5" stop-color="#9AD8FF" stop-opacity="0.13"/>
   <stop offset="1" stop-color="#9AD8FF" stop-opacity="0"/></linearGradient>
 <radialGradient id="log-halo" cx="0.85" cy="0" r="0.9">
-  <stop offset="0" stop-color="#1E6BFF" stop-opacity="0.30"/><stop offset="0.5" stop-color="#1E6BFF" stop-opacity="0.06"/>
+  <stop offset="0" stop-color="#1E6BFF" stop-opacity="0.42"/><stop offset="0.5" stop-color="#1E6BFF" stop-opacity="0.10"/>
   <stop offset="1" stop-color="#1E6BFF" stop-opacity="0"/></radialGradient>
 <pattern id="log-grid" width="24" height="24" patternUnits="userSpaceOnUse">
   <path d="M24 0H0V24" fill="none" stroke="#1B2B45" stroke-width="0.6" opacity="0.55"/></pattern>
@@ -43,13 +43,20 @@
   <rect width="880" height="776" fill="url(#log-fadeg)"/></mask>
 <filter id="log-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
 <filter id="log-soft" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="2.5"/></filter>
+<radialGradient id="log-cglow" cx="0" cy="0" r="1">
+  <stop offset="0" stop-color="#1E6BFF" stop-opacity="0.42"/><stop offset="0.45" stop-color="#1E6BFF" stop-opacity="0.12"/>
+  <stop offset="1" stop-color="#1E6BFF" stop-opacity="0"/></radialGradient>
+<filter id="log-neon" x="-20%" y="-45%" width="140%" height="190%" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/><feFlood flood-color="#3FA9FF" flood-opacity="0.9"/>
+  <feComposite in2="b" operator="in" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="log-bloom" x="-20%" y="-35%" width="140%" height="170%"><feGaussianBlur stdDeviation="5"/></filter>
 <clipPath id="log-clip"><rect x="0.5" y="0.5" width="879" height="775" rx="20"/></clipPath><linearGradient id="log-vline" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9AD8FF"/><stop offset="0.7" stop-color="#3FA9FF"/><stop offset="1" stop-color="#1E6BFF"/></linearGradient><linearGradient id="log-beamv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3FA9FF" stop-opacity="0"/><stop offset="0.8" stop-color="#9AD8FF"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient></defs>
 <rect x="0.5" y="0.5" width="879" height="775" rx="20" fill="#04060B"/>
 <rect x="0.5" y="0.5" width="879" height="775" rx="20" fill="url(#log-halo)"/>
 <rect width="880" height="776" fill="url(#log-grid)" mask="url(#log-fade)"/>
 <text x="32" y="44" class="log-m" font-size="11" fill="#3FA9FF" letter-spacing="2.2" text-anchor="start">04 · BUILD LOG</text>
 <text x="848" y="44" class="log-m" font-size="10.5" fill="#7E8FAD" letter-spacing="2" text-anchor="end">MILESTONES · NOT COMMITS</text>
-<text x="30" y="100" class="log-s" font-size="44" fill="#EAF2FF">Impact, not activity.</text>
+<text x="30" y="100" class="log-s" font-size="44" fill="#EAF2FF" filter="url(#log-neon)">Impact, not activity.</text>
 <rect x="32" y="118" width="816" height="1" fill="#1B2B45"/>
 <rect x="32" y="117" width="430" height="3" rx="1.5" fill="url(#log-line)" filter="url(#log-soft)" opacity="0.9"/>
 <rect x="32" y="118" width="430" height="1" fill="url(#log-line)"/>
@@ -58,56 +65,75 @@
 <clipPath id="log-lc"><rect x="190" y="194" width="20" height="504"/></clipPath><g clip-path="url(#log-lc)"><g style="animation:log-travel 4.5s cubic-bezier(.45,0,.3,1) infinite"><rect x="197" y="104" width="6" height="90" rx="3" fill="url(#log-beamv)" filter="url(#log-soft)"/><rect x="199" y="104" width="2" height="90" rx="1" fill="url(#log-beamv)"/></g></g>
 <g class="log-i0">
 <text x="182" y="198" class="log-m" font-size="11" fill="#9AD8FF" text-anchor="end" letter-spacing="1.2">JUN 2024 – AUG 2025</text>
-<rect x="226" y="168" width="622" height="94" rx="12" fill="url(#log-card)" stroke="#1B2B45" stroke-opacity="1"/>
+<rect x="226" y="168" width="622" height="94" rx="12" fill="none" stroke="#1E6BFF" stroke-width="3" opacity="0.6" filter="url(#log-bloom)"/>
+<rect x="226" y="168" width="622" height="94" rx="12" fill="#04060B"/>
+<rect x="226" y="168" width="622" height="94" rx="12" fill="url(#log-cglow)"/>
+<rect x="226" y="168" width="622" height="94" rx="12" fill="none" stroke="#3FA9FF" stroke-opacity="0.7" stroke-width="1.5"/>
 <rect x="226" y="184" width="2" height="20" rx="1" fill="#3FA9FF"/>
 <text x="248" y="202" class="log-s" font-size="21" fill="#EAF2FF">Techmed.AI · AI/ML Engineer</text>
-<text x="248" y="234" class="log-m" font-size="12" fill="#7E8FAD">PyTorch models (classification, regression, NLP) trained on CUDA; demand</text><text x="248" y="252" class="log-m" font-size="12" fill="#7E8FAD">forecasting across 10,000+ records · +15% scheduling · +10% reliability.</text>
+<text x="248" y="234" class="log-m" font-size="12" fill="#A9B8D3">PyTorch models (classification, regression, NLP) trained on CUDA; demand</text><text x="248" y="252" class="log-m" font-size="12" fill="#A9B8D3">forecasting across 10,000+ records · +15% scheduling · +10% reliability.</text>
 <circle cx="200" cy="194" r="7" fill="#04060B" stroke="#9AD8FF" stroke-width="1.5"/><circle cx="200" cy="194" r="3" fill="#9AD8FF"/>
 </g>
 <g class="log-i1">
 <text x="182" y="306" class="log-m" font-size="11" fill="#9AD8FF" text-anchor="end" letter-spacing="1.2">JAN 2025 → NOW</text>
-<rect x="226" y="276" width="622" height="94" rx="12" fill="url(#log-card)" stroke="#1B2B45" stroke-opacity="1"/>
+<rect x="226" y="276" width="622" height="94" rx="12" fill="none" stroke="#1E6BFF" stroke-width="3" opacity="0.6" filter="url(#log-bloom)"/>
+<rect x="226" y="276" width="622" height="94" rx="12" fill="#04060B"/>
+<rect x="226" y="276" width="622" height="94" rx="12" fill="url(#log-cglow)"/>
+<rect x="226" y="276" width="622" height="94" rx="12" fill="none" stroke="#3FA9FF" stroke-opacity="0.7" stroke-width="1.5"/>
 <rect x="226" y="292" width="2" height="20" rx="1" fill="#3FA9FF"/>
 <text x="248" y="310" class="log-s" font-size="21" fill="#EAF2FF">ACM at SFSU · Project Lead, AI/ML SIG</text>
-<text x="248" y="342" class="log-m" font-size="12" fill="#7E8FAD">Leading 8 students building an open-source AI course recommendation tool.</text><text x="248" y="360" class="log-m" font-size="12" fill="#7E8FAD">Grew workshop attendance from 12 to 40+.</text>
+<text x="248" y="342" class="log-m" font-size="12" fill="#A9B8D3">Leading 8 students building an open-source AI course recommendation tool.</text><text x="248" y="360" class="log-m" font-size="12" fill="#A9B8D3">Grew workshop attendance from 12 to 40+.</text>
 <circle cx="200" cy="302" r="7" fill="#04060B" stroke="#9AD8FF" stroke-width="1.5"/><circle cx="200" cy="302" r="3" fill="#9AD8FF"/>
 </g>
 <g class="log-i2">
 <text x="182" y="414" class="log-m" font-size="11" fill="#9AD8FF" text-anchor="end" letter-spacing="1.2">2025</text>
-<rect x="226" y="384" width="622" height="76" rx="12" fill="url(#log-card)" stroke="#1B2B45" stroke-opacity="1"/>
+<rect x="226" y="384" width="622" height="76" rx="12" fill="none" stroke="#1E6BFF" stroke-width="3" opacity="0.6" filter="url(#log-bloom)"/>
+<rect x="226" y="384" width="622" height="76" rx="12" fill="#04060B"/>
+<rect x="226" y="384" width="622" height="76" rx="12" fill="url(#log-cglow)"/>
+<rect x="226" y="384" width="622" height="76" rx="12" fill="none" stroke="#3FA9FF" stroke-opacity="0.7" stroke-width="1.5"/>
 <rect x="226" y="400" width="2" height="20" rx="1" fill="#3FA9FF"/>
 <text x="248" y="418" class="log-s" font-size="21" fill="#EAF2FF">SF Hacks 2025 · Top 10 of 80+ teams</text>
-<text x="248" y="450" class="log-m" font-size="12" fill="#7E8FAD">Led a 4-person team building an AI-powered job matching app.</text>
+<text x="248" y="450" class="log-m" font-size="12" fill="#A9B8D3">Led a 4-person team building an AI-powered job matching app.</text>
 <circle cx="200" cy="410" r="7" fill="#04060B" stroke="#9AD8FF" stroke-width="1.5"/><circle cx="200" cy="410" r="3" fill="#9AD8FF"/>
 </g>
 <g class="log-i3">
 <text x="182" y="504" class="log-m" font-size="11" fill="#9AD8FF" text-anchor="end" letter-spacing="1.2">JUN – AUG 2026</text>
-<rect x="226" y="474" width="622" height="94" rx="12" fill="url(#log-card)" stroke="#1B2B45" stroke-opacity="1"/>
+<rect x="226" y="474" width="622" height="94" rx="12" fill="none" stroke="#1E6BFF" stroke-width="3" opacity="0.6" filter="url(#log-bloom)"/>
+<rect x="226" y="474" width="622" height="94" rx="12" fill="#04060B"/>
+<rect x="226" y="474" width="622" height="94" rx="12" fill="url(#log-cglow)"/>
+<rect x="226" y="474" width="622" height="94" rx="12" fill="none" stroke="#3FA9FF" stroke-opacity="0.7" stroke-width="1.5"/>
 <rect x="226" y="490" width="2" height="20" rx="1" fill="#3FA9FF"/>
 <text x="248" y="508" class="log-s" font-size="21" fill="#EAF2FF">Impetus Technologies · Software Engineer Intern</text>
-<text x="248" y="540" class="log-m" font-size="12" fill="#7E8FAD">n8n agentic workflow drafting SOWs with a quote-and-verify guardrail;</text><text x="248" y="558" class="log-m" font-size="12" fill="#7E8FAD">debugged auto-converted PySpark across a 50+ table enterprise schema.</text>
+<text x="248" y="540" class="log-m" font-size="12" fill="#A9B8D3">n8n agentic workflow drafting SOWs with a quote-and-verify guardrail;</text><text x="248" y="558" class="log-m" font-size="12" fill="#A9B8D3">debugged auto-converted PySpark across a 50+ table enterprise schema.</text>
 <circle cx="200" cy="500" r="7" fill="#04060B" stroke="#9AD8FF" stroke-width="1.5"/><circle cx="200" cy="500" r="3" fill="#9AD8FF"/>
 </g>
 <g class="log-i4">
 <text x="182" y="612" class="log-m" font-size="11" fill="#9AD8FF" text-anchor="end" letter-spacing="1.2">NOV 2026</text>
-<rect x="226" y="582" width="622" height="76" rx="12" fill="url(#log-card)" stroke="#1B2B45" stroke-opacity="1"/>
+<rect x="226" y="582" width="622" height="76" rx="12" fill="none" stroke="#1E6BFF" stroke-width="3" opacity="0.6" filter="url(#log-bloom)"/>
+<rect x="226" y="582" width="622" height="76" rx="12" fill="#04060B"/>
+<rect x="226" y="582" width="622" height="76" rx="12" fill="url(#log-cglow)"/>
+<rect x="226" y="582" width="622" height="76" rx="12" fill="none" stroke="#3FA9FF" stroke-opacity="0.7" stroke-width="1.5"/>
 <rect x="226" y="598" width="2" height="20" rx="1" fill="#3FA9FF"/>
 <text x="248" y="616" class="log-s" font-size="21" fill="#EAF2FF">IncidentLens shipped</text>
-<text x="248" y="648" class="log-m" font-size="12" fill="#7E8FAD">99.9% root-cause accuracy on 1,000 held-out incidents (vs 64.6% baseline).</text>
+<text x="248" y="648" class="log-m" font-size="12" fill="#A9B8D3">99.9% root-cause accuracy on 1,000 held-out incidents (vs 64.6% baseline).</text>
 <circle cx="200" cy="608" r="7" fill="#04060B" stroke="#9AD8FF" stroke-width="1.5"/><circle cx="200" cy="608" r="3" fill="#9AD8FF"/>
 </g>
 <g class="log-i5">
 <text x="182" y="702" class="log-m" font-size="11" fill="#3FA9FF" text-anchor="end" letter-spacing="1.2">NOW</text>
-<rect x="226" y="672" width="622" height="76" rx="12" fill="url(#log-card)" stroke="#3FA9FF" stroke-opacity="0.7"/>
+<rect x="226" y="672" width="622" height="76" rx="12" fill="none" stroke="#1E6BFF" stroke-width="3" opacity="0.95" filter="url(#log-bloom)"/>
+<rect x="226" y="672" width="622" height="76" rx="12" fill="#04060B"/>
+<rect x="226" y="672" width="622" height="76" rx="12" fill="url(#log-cglow)"/>
+<rect x="226" y="672" width="622" height="76" rx="12" fill="none" stroke="#3FA9FF" stroke-opacity="0.95" stroke-width="1.5"/>
 <rect x="226" y="688" width="2" height="20" rx="1" fill="#3FA9FF"/>
 <text x="248" y="706" class="log-s" font-size="21" fill="#EAF2FF">Building AI agents · open to new-grad roles</text>
-<text x="248" y="738" class="log-m" font-size="12" fill="#7E8FAD">B.S. Computer Science, SFSU · graduating May 2027 · San Francisco, CA</text>
+<text x="248" y="738" class="log-m" font-size="12" fill="#A9B8D3">B.S. Computer Science, SFSU · graduating May 2027 · San Francisco, CA</text>
 <circle cx="200" cy="698" r="7" fill="none" stroke="#3FA9FF" stroke-width="1.2"><animate attributeName="r" values="7;20;7" dur="2.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="2.2s" repeatCount="indefinite"/></circle><circle cx="200" cy="698" r="11" fill="#3FA9FF" opacity="0.45" filter="url(#log-soft)"/><circle cx="200" cy="698" r="7" fill="#3FA9FF"/>
 </g>
 <g clip-path="url(#log-clip)">
   <rect width="880" height="776" fill="url(#log-scan)"/>
   <g class="log-sweep"><rect x="-520" y="-40" width="300" height="856" fill="url(#log-shine)" transform="skewX(-18)"/></g>
 </g>
-<rect x="0.5" y="0.5" width="879" height="775" rx="20" fill="none" stroke="url(#log-edge)" stroke-width="1"/>
-<rect x="60" y="0" width="760" height="1" fill="url(#log-top)"/>
+<g clip-path="url(#log-clip)"><rect x="0.75" y="0.75" width="878.5" height="774.5" rx="20" fill="none" stroke="#1E6BFF" stroke-width="6" opacity="0.55" filter="url(#log-blur)"/></g>
+<rect x="0.75" y="0.75" width="878.5" height="774.5" rx="20" fill="none" stroke="url(#log-edge)" stroke-width="1.5"/>
+<rect x="60" y="0" width="760" height="1.5" fill="url(#log-top)"/>
 </svg>
