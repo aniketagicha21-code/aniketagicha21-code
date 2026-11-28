@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 880 654" role="img" aria-labelledby="rec-t rec-d">
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 880 722" role="img" aria-labelledby="rec-t rec-d">
 <title id="rec-t">Recognition — Proof, on the record.</title>
 <desc id="rec-d">SF Hacks 2025: Top 10 of 80+ teams, led a 4-person team, AI-powered job matching app. ACM at SFSU: Project Lead of the AI/ML Special Interest Group, leading 8 students on an open-source AI course recommender and growing workshop attendance from 12 to 40+. Experience: Impetus Technologies, Software Engineer Intern, Los Gatos, CA, Jun–Aug 2026; Techmed.AI, AI/ML Engineer, Delhi, India, Jun 2024–Aug 2025.</desc>
 <style>
@@ -38,8 +38,8 @@
   <rect width="4" height="1" fill="#FFFFFF" opacity="0.025"/></pattern>
 <radialGradient id="rec-fadeg" cx="0.5" cy="0.35" r="0.75">
   <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
-<mask id="rec-fade" maskUnits="userSpaceOnUse" x="0" y="0" width="880" height="654">
-  <rect width="880" height="654" fill="url(#rec-fadeg)"/></mask>
+<mask id="rec-fade" maskUnits="userSpaceOnUse" x="0" y="0" width="880" height="722">
+  <rect width="880" height="722" fill="url(#rec-fadeg)"/></mask>
 <filter id="rec-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
 <filter id="rec-soft" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="2.5"/></filter>
 <radialGradient id="rec-cglow" cx="0" cy="0" r="1">
@@ -49,10 +49,10 @@
   <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/><feFlood flood-color="#3FA9FF" flood-opacity="0.9"/>
   <feComposite in2="b" operator="in" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <filter id="rec-bloom" x="-20%" y="-35%" width="140%" height="170%"><feGaussianBlur stdDeviation="5"/></filter>
-<clipPath id="rec-clip"><rect x="0.5" y="0.5" width="879" height="653" rx="20"/></clipPath></defs>
-<rect x="0.5" y="0.5" width="879" height="653" rx="20" fill="#04060B"/>
-<rect x="0.5" y="0.5" width="879" height="653" rx="20" fill="url(#rec-halo)"/>
-<rect width="880" height="654" fill="url(#rec-grid)" mask="url(#rec-fade)"/>
+<clipPath id="rec-clip"><rect x="0.5" y="0.5" width="879" height="721" rx="20"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="879" height="721" rx="20" fill="#04060B"/>
+<rect x="0.5" y="0.5" width="879" height="721" rx="20" fill="url(#rec-halo)"/>
+<rect width="880" height="722" fill="url(#rec-grid)" mask="url(#rec-fade)"/>
 <text x="32" y="44" class="rec-m" font-size="11" fill="#3FA9FF" letter-spacing="2.2" text-anchor="start">01 · RECOGNITION</text>
 <text x="848" y="44" class="rec-m" font-size="10.5" fill="#7E8FAD" letter-spacing="2" text-anchor="end">2025 – 2026</text>
 <text x="30" y="100" class="rec-s" font-size="44" fill="#EAF2FF" filter="url(#rec-neon)">Proof, on the record.</text>
@@ -60,14 +60,14 @@
 <rect x="32" y="117" width="440" height="3" rx="1.5" fill="url(#rec-line)" filter="url(#rec-soft)" opacity="0.9"/>
 <rect x="32" y="118" width="440" height="1" fill="url(#rec-line)"/>
 <g>
-<rect x="32" y="152" width="536" height="272" rx="18" fill="none" stroke="#1E6BFF" stroke-width="3" opacity="0.9" filter="url(#rec-bloom)"/>
-<rect x="32" y="152" width="536" height="272" rx="18" fill="#04060B"/>
-<rect x="32" y="152" width="536" height="272" rx="18" fill="url(#rec-cglow)"/>
-<rect x="32" y="152" width="536" height="272" rx="18" fill="none" stroke="#3FA9FF" stroke-opacity="0.7" stroke-width="1.5"/>
+<rect x="32" y="152" width="536" height="340" rx="18" fill="none" stroke="#1E6BFF" stroke-width="3" opacity="0.9" filter="url(#rec-bloom)"/>
+<rect x="32" y="152" width="536" height="340" rx="18" fill="#04060B"/>
+<rect x="32" y="152" width="536" height="340" rx="18" fill="url(#rec-cglow)"/>
+<rect x="32" y="152" width="536" height="340" rx="18" fill="none" stroke="#3FA9FF" stroke-opacity="0.7" stroke-width="1.5"/>
 <rect x="56" y="152" width="488" height="1" fill="url(#rec-top)" opacity="0.8"/>
-<clipPath id="rec-gc0"><rect x="32" y="152" width="536" height="272" rx="18"/></clipPath>
-<g clip-path="url(#rec-gc0)"><text x="554" y="448" class="rec-n" font-size="150" fill="#3FA9FF" opacity="0.2" text-anchor="end" filter="url(#rec-neon)">TOP 10</text>
-<text x="554" y="448" class="rec-n" font-size="150" fill="none" stroke="#9AD8FF" stroke-opacity="0.22" stroke-width="1" text-anchor="end">TOP 10</text></g>
+<clipPath id="rec-gc0"><rect x="32" y="152" width="536" height="340" rx="18"/></clipPath>
+<g clip-path="url(#rec-gc0)"><text x="546" y="472" class="rec-n" font-size="150" fill="#3FA9FF" opacity="0.2" text-anchor="end" filter="url(#rec-neon)">TOP 10</text>
+<text x="546" y="472" class="rec-n" font-size="150" fill="none" stroke="#9AD8FF" stroke-opacity="0.22" stroke-width="1" text-anchor="end">TOP 10</text></g>
 <text x="60" y="192" class="rec-m" font-size="11" fill="#3FA9FF" letter-spacing="2.2" text-anchor="start">SF HACKS 2025 · HACKATHON</text>
 <text x="544" y="192" class="rec-m" font-size="10.5" fill="#7E8FAD" letter-spacing="1.5" text-anchor="end">2025</text>
 <text x="58" y="250" class="rec-s" font-size="50" fill="url(#rec-num)" filter="url(#rec-neon)">SF Hacks 2025</text>
@@ -77,56 +77,57 @@
 <text x="60" y="328" class="rec-m" font-size="12.5" fill="#EAF2FF">led a 4-person team <tspan fill="#3FA9FF">·</tspan> AI-powered job matching app</text>
 </g>
 <g>
-<rect x="584" y="152" width="264" height="272" rx="18" fill="none" stroke="#1E6BFF" stroke-width="3" opacity="0.9" filter="url(#rec-bloom)"/>
-<rect x="584" y="152" width="264" height="272" rx="18" fill="#04060B"/>
-<rect x="584" y="152" width="264" height="272" rx="18" fill="url(#rec-cglow)"/>
-<rect x="584" y="152" width="264" height="272" rx="18" fill="none" stroke="#3FA9FF" stroke-opacity="0.7" stroke-width="1.5"/>
+<rect x="584" y="152" width="264" height="340" rx="18" fill="none" stroke="#1E6BFF" stroke-width="3" opacity="0.9" filter="url(#rec-bloom)"/>
+<rect x="584" y="152" width="264" height="340" rx="18" fill="#04060B"/>
+<rect x="584" y="152" width="264" height="340" rx="18" fill="url(#rec-cglow)"/>
+<rect x="584" y="152" width="264" height="340" rx="18" fill="none" stroke="#3FA9FF" stroke-opacity="0.7" stroke-width="1.5"/>
 <rect x="608" y="152" width="216" height="1" fill="url(#rec-top)" opacity="0.8"/>
-<clipPath id="rec-gc1"><rect x="584" y="152" width="264" height="272" rx="18"/></clipPath>
-<text x="854" y="468" class="rec-n" font-size="150" fill="#3FA9FF" opacity="0.1" text-anchor="end" clip-path="url(#rec-gc1)">40+</text>
+<clipPath id="rec-gc1"><rect x="584" y="152" width="264" height="340" rx="18"/></clipPath>
+<g clip-path="url(#rec-gc1)"><text x="826" y="472" class="rec-n" font-size="104" fill="#3FA9FF" opacity="0.2" text-anchor="end" filter="url(#rec-neon)">40+</text>
+<text x="826" y="472" class="rec-n" font-size="104" fill="none" stroke="#9AD8FF" stroke-opacity="0.22" stroke-width="1" text-anchor="end">40+</text></g>
 <text x="608" y="192" class="rec-m" font-size="10.5" fill="#3FA9FF" letter-spacing="1.6" text-anchor="start">ACM AT SFSU · AI/ML SIG</text>
 <text x="608" y="212" class="rec-m" font-size="10" fill="#7E8FAD" letter-spacing="1.5" text-anchor="start">JAN 2025 → NOW</text>
-<text x="606" y="276" class="rec-n" font-size="58" fill="url(#rec-num)" opacity="0.6">12</text>
-<path d="M671 256h26m-8 -7l8 7l-8 7" fill="none" stroke="#3FA9FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="707" y="276" class="rec-n" font-size="58" fill="url(#rec-num)" filter="url(#rec-neon)">40+</text>
-<text x="608" y="306" class="rec-s" font-size="19" font-style="italic" fill="#9AD8FF">workshop attendance</text>
-<rect x="608" y="324" width="216" height="1" fill="#3FA9FF" opacity="0.25"/>
-<rect x="608" y="324" width="44" height="1.5" fill="#3FA9FF"/>
-<text x="608" y="350" class="rec-m" font-size="11.5" fill="#EAF2FF">Project Lead</text>
-<text x="608" y="368" class="rec-m" font-size="11.5" fill="#A9B8D3">AI/ML Special Interest Group</text>
-<text x="608" y="386" class="rec-m" font-size="11.5" fill="#A9B8D3">8 students · open-source AI</text>
-<text x="608" y="404" class="rec-m" font-size="11.5" fill="#A9B8D3">course recommender</text>
+<text x="606" y="268" class="rec-n" font-size="58" fill="url(#rec-num)" opacity="0.6">12</text>
+<path d="M671 248h26m-8 -7l8 7l-8 7" fill="none" stroke="#3FA9FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="707" y="268" class="rec-n" font-size="58" fill="url(#rec-num)" filter="url(#rec-neon)">40+</text>
+<text x="608" y="298" class="rec-s" font-size="19" font-style="italic" fill="#9AD8FF">workshop attendance</text>
+<rect x="608" y="314" width="216" height="1" fill="#3FA9FF" opacity="0.25"/>
+<rect x="608" y="314" width="44" height="1.5" fill="#3FA9FF"/>
+<text x="608" y="338" class="rec-m" font-size="11.5" fill="#EAF2FF">Project Lead</text>
+<text x="608" y="355" class="rec-m" font-size="11.5" fill="#A9B8D3">AI/ML Special Interest Group</text>
+<text x="608" y="372" class="rec-m" font-size="11.5" fill="#A9B8D3">8 students · open-source AI</text>
+<text x="608" y="389" class="rec-m" font-size="11.5" fill="#A9B8D3">course recommender</text>
 </g>
-<rect x="32" y="454" width="228" height="1" fill="#3FA9FF" opacity="0.35"/><rect x="620" y="454" width="228" height="1" fill="#3FA9FF" opacity="0.35"/><text x="440.0" y="458" class="rec-m" font-size="10.5" fill="#3FA9FF" letter-spacing="2.4" text-anchor="middle" filter="url(#rec-neon)" xml:space="preserve">HACKATHONS  ·  LEADERSHIP  ·  INDUSTRY</text>
+<rect x="32" y="522" width="228" height="1" fill="#3FA9FF" opacity="0.35"/><rect x="620" y="522" width="228" height="1" fill="#3FA9FF" opacity="0.35"/><text x="440.0" y="526" class="rec-m" font-size="10.5" fill="#3FA9FF" letter-spacing="2.4" text-anchor="middle" filter="url(#rec-neon)" xml:space="preserve">HACKATHONS  ·  LEADERSHIP  ·  INDUSTRY</text>
 <g>
-<rect x="32" y="480" width="816" height="66" rx="12" fill="none" stroke="#1E6BFF" stroke-width="3" opacity="0.9" filter="url(#rec-bloom)"/>
-<rect x="32" y="480" width="816" height="66" rx="12" fill="#04060B"/>
-<rect x="32" y="480" width="816" height="66" rx="12" fill="url(#rec-cglow)"/>
-<rect x="32" y="480" width="816" height="66" rx="12" fill="none" stroke="#3FA9FF" stroke-opacity="0.7" stroke-width="1.5"/>
-<rect x="32" y="496" width="2" height="34" rx="1" fill="#3FA9FF"/>
-<text x="56" y="510" class="rec-s" font-size="21" fill="#EAF2FF">Impetus Technologies</text>
-<text x="56" y="530" class="rec-m" font-size="10" fill="#7E8FAD" letter-spacing="1">LOS GATOS, CA · JUN – AUG 2026</text>
-<text x="354" y="510" class="rec-m" font-size="11.5" fill="#9AD8FF">SWE Intern · Pre-Sales &amp; Solutions Engineering</text>
-<text x="354" y="530" class="rec-m" font-size="11.5" fill="#A9B8D3">n8n SOW agent · PySpark fixes, 50+ table schema</text>
-<text x="826" y="510" class="rec-m" font-size="10" fill="#3FA9FF" text-anchor="end" letter-spacing="1.8">EXPERIENCE</text>
+<rect x="32" y="548" width="816" height="66" rx="12" fill="none" stroke="#1E6BFF" stroke-width="3" opacity="0.9" filter="url(#rec-bloom)"/>
+<rect x="32" y="548" width="816" height="66" rx="12" fill="#04060B"/>
+<rect x="32" y="548" width="816" height="66" rx="12" fill="url(#rec-cglow)"/>
+<rect x="32" y="548" width="816" height="66" rx="12" fill="none" stroke="#3FA9FF" stroke-opacity="0.7" stroke-width="1.5"/>
+<rect x="32" y="564" width="2" height="34" rx="1" fill="#3FA9FF"/>
+<text x="56" y="578" class="rec-s" font-size="21" fill="#EAF2FF">Impetus Technologies</text>
+<text x="56" y="598" class="rec-m" font-size="10" fill="#7E8FAD" letter-spacing="1">LOS GATOS, CA · JUN – AUG 2026</text>
+<text x="354" y="578" class="rec-m" font-size="11.5" fill="#9AD8FF">SWE Intern · Pre-Sales &amp; Solutions Engineering</text>
+<text x="354" y="598" class="rec-m" font-size="11.5" fill="#A9B8D3">n8n SOW agent · PySpark fixes, 50+ table schema</text>
+<text x="826" y="578" class="rec-m" font-size="10" fill="#3FA9FF" text-anchor="end" letter-spacing="1.8">EXPERIENCE</text>
 </g>
 <g>
-<rect x="32" y="558" width="816" height="66" rx="12" fill="none" stroke="#1E6BFF" stroke-width="3" opacity="0.9" filter="url(#rec-bloom)"/>
-<rect x="32" y="558" width="816" height="66" rx="12" fill="#04060B"/>
-<rect x="32" y="558" width="816" height="66" rx="12" fill="url(#rec-cglow)"/>
-<rect x="32" y="558" width="816" height="66" rx="12" fill="none" stroke="#3FA9FF" stroke-opacity="0.7" stroke-width="1.5"/>
-<rect x="32" y="574" width="2" height="34" rx="1" fill="#3FA9FF"/>
-<text x="56" y="588" class="rec-s" font-size="21" fill="#EAF2FF">Techmed.AI</text>
-<text x="56" y="608" class="rec-m" font-size="10" fill="#7E8FAD" letter-spacing="1">DELHI, INDIA · JUN 2024 – AUG 2025</text>
-<text x="354" y="588" class="rec-m" font-size="11.5" fill="#9AD8FF">AI/ML Engineer · PyTorch models trained on CUDA</text>
-<text x="354" y="608" class="rec-m" font-size="11.5" fill="#A9B8D3">10,000+ records · +15% scheduling efficiency</text>
-<text x="826" y="588" class="rec-m" font-size="10" fill="#3FA9FF" text-anchor="end" letter-spacing="1.8">EXPERIENCE</text>
+<rect x="32" y="626" width="816" height="66" rx="12" fill="none" stroke="#1E6BFF" stroke-width="3" opacity="0.9" filter="url(#rec-bloom)"/>
+<rect x="32" y="626" width="816" height="66" rx="12" fill="#04060B"/>
+<rect x="32" y="626" width="816" height="66" rx="12" fill="url(#rec-cglow)"/>
+<rect x="32" y="626" width="816" height="66" rx="12" fill="none" stroke="#3FA9FF" stroke-opacity="0.7" stroke-width="1.5"/>
+<rect x="32" y="642" width="2" height="34" rx="1" fill="#3FA9FF"/>
+<text x="56" y="656" class="rec-s" font-size="21" fill="#EAF2FF">Techmed.AI</text>
+<text x="56" y="676" class="rec-m" font-size="10" fill="#7E8FAD" letter-spacing="1">DELHI, INDIA · JUN 2024 – AUG 2025</text>
+<text x="354" y="656" class="rec-m" font-size="11.5" fill="#9AD8FF">AI/ML Engineer · PyTorch models trained on CUDA</text>
+<text x="354" y="676" class="rec-m" font-size="11.5" fill="#A9B8D3">10,000+ records · +15% scheduling efficiency</text>
+<text x="826" y="656" class="rec-m" font-size="10" fill="#3FA9FF" text-anchor="end" letter-spacing="1.8">EXPERIENCE</text>
 </g>
 <g clip-path="url(#rec-clip)">
-  <rect width="880" height="654" fill="url(#rec-scan)"/>
-  <g class="rec-sweep"><rect x="-520" y="-40" width="300" height="734" fill="url(#rec-shine)" transform="skewX(-18)"/></g>
+  <rect width="880" height="722" fill="url(#rec-scan)"/>
+  <g class="rec-sweep"><rect x="-520" y="-40" width="300" height="802" fill="url(#rec-shine)" transform="skewX(-18)"/></g>
 </g>
-<g clip-path="url(#rec-clip)"><rect x="0.75" y="0.75" width="878.5" height="652.5" rx="20" fill="none" stroke="#1E6BFF" stroke-width="6" opacity="0.55" filter="url(#rec-blur)"/></g>
-<rect x="0.75" y="0.75" width="878.5" height="652.5" rx="20" fill="none" stroke="url(#rec-edge)" stroke-width="1.5"/>
+<g clip-path="url(#rec-clip)"><rect x="0.75" y="0.75" width="878.5" height="720.5" rx="20" fill="none" stroke="#1E6BFF" stroke-width="6" opacity="0.55" filter="url(#rec-blur)"/></g>
+<rect x="0.75" y="0.75" width="878.5" height="720.5" rx="20" fill="none" stroke="url(#rec-edge)" stroke-width="1.5"/>
 <rect x="60" y="0" width="760" height="1.5" fill="url(#rec-top)"/>
 </svg>
