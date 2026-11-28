@@ -29,7 +29,7 @@ Finishing my B.S. in Computer Science at San Francisco State (May 2027), with ex
 </p>
 <p align="center">
   <a href="https://github.com/aniketagicha21-code/incidentlens"><img src="https://img.shields.io/badge/-Repository-1E6BFF?style=for-the-badge&logo=github&logoColor=white&labelColor=04060B" alt="IncidentLens repository"></a>
-  <a href="https://aniketagicha21-code.github.io/incidentlens/"><img src="https://img.shields.io/badge/-Live-1E6BFF?style=for-the-badge&logo=github&logoColor=white&labelColor=04060B" alt="IncidentLens live demo"></a>
+  <a href="https://incidentlens-ai.vercel.app"><img src="https://img.shields.io/badge/-Live-1E6BFF?style=for-the-badge&logo=vercel&logoColor=white&labelColor=04060B" alt="IncidentLens live demo"></a>
 </p>
 
 <br>
